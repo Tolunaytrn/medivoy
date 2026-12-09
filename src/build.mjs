@@ -5,7 +5,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const OUT = path.join(ROOT, process.env.OUT_DIR || 'dist');
+const OUT = path.resolve(ROOT, process.env.OUT_DIR || 'dist');
 const PREVIEW = process.argv.includes('--preview');
 
 const site = JSON.parse(fs.readFileSync(path.join(ROOT, 'config/site.json'), 'utf8'));
