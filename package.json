@@ -1,0 +1,10 @@
+{
+  "name": "medivoy",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "preview": "node src/build.mjs --preview",
+    "serve": "node src/build.mjs && python3 -m http.server 8080 -d dist"
+  }
+}

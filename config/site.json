@@ -1,0 +1,17 @@
+{
+  "_aciklama": "Sitenin genel ayarları. Değiştirince site otomatik yeniden yayınlanır.",
+  "brand": "Medivoy",
+  "siteUrl": "https://medivoy.com",
+  "whatsapp": "905380942797",
+  "phoneDisplay": "+90 538 094 27 97",
+  "email": "",
+  "clinicName": "Soraca Medical",
+  "clinicCity": "",
+  "currency": "€",
+  "languages": ["en", "de", "ar"],
+  "defaultLanguage": "en",
+  "_takip_aciklama": "Google Analytics 4 ölçüm kimliği (G-XXXX) ve Meta Pixel kimliği. Boş bırakılırsa takip kodu yüklenmez.",
+  "ga4Id": "",
+  "metaPixelId": "",
+  "googleSiteVerification": ""
+}

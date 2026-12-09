@@ -1,0 +1,11 @@
+{
+  "_aciklama": "FİYAT LİSTESİ – sadece bu dosyadaki sayıları değiştir. 'from' = sitede yazan 'başlangıç fiyatı' (Euro, paket fiyatı, otel dahil). 'hotelNights' = pakete dahil otel gecesi. 'stayDays' = Türkiye'de kalınması gereken toplam gün. 'show' = false yaparsan o işlemin fiyatı sitede gizlenir ve 'Fiyat al' yazar. ŞU ANKİ FİYATLAR ÖRNEKTİR, YAYINDAN ÖNCE GÜNCELLE.",
+  "hair-transplant":   { "from": 1990, "hotelNights": 3, "stayDays": 3, "show": true },
+  "rhinoplasty":       { "from": 2900, "hotelNights": 6, "stayDays": 7, "show": true },
+  "breast-aesthetics": { "from": 3200, "hotelNights": 6, "stayDays": 7, "show": true },
+  "liposuction-bbl":   { "from": 2900, "hotelNights": 6, "stayDays": 7, "show": true },
+  "eyelid-surgery":    { "from": 1800, "hotelNights": 5, "stayDays": 6, "show": true },
+  "tummy-tuck":        { "from": 3500, "hotelNights": 7, "stayDays": 8, "show": true },
+  "facelift":          { "from": 4500, "hotelNights": 8, "stayDays": 10, "show": true },
+  "hollywood-smile":   { "from": 2500, "hotelNights": 6, "stayDays": 7, "show": true }
+}
