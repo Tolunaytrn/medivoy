@@ -10,24 +10,25 @@ _Son güncelleme: 9 Aralık 2026_
 
 ## 2. Hedef
 - **Kitle:** Karar vermiş ya da karar aşamasındaki hastalar. Bu kişiler Google'da "fiyat" ve "Türkiye" kelimeleriyle arama yapar.
-- **Diller ve pazarlar:** İngilizce (İngiltere), Almanca (Almanya, Avusturya, İsviçre), Arapça (Körfez ülkeleri).
+- **Diller ve pazarlar:** İngilizce (İngiltere), Almanca (Almanya, Avusturya, İsviçre), Arapça (Körfez ülkeleri), Türkçe (Avrupa'daki gurbetçiler).
+- **Ana sayfa İngilizce:** Site adresi her zaman `/en/` sayfasını açar. Diğer dillere menüden geçilir.
 - **Tek dönüşüm hedefi:** Ziyaretçinin **WhatsApp'tan yazması** (+90 538 094 27 97). Satış WhatsApp'ta, çeviri yardımıyla yapılır.
 
 ## 3. Sitede olanlar (1. sürüm – hazır)
-| Sayfa | EN | DE | AR |
-|---|---|---|---|
-| Ana sayfa | ✓ | ✓ | ✓ |
-| Saç ekimi | ✓ | ✓ | ✓ |
-| Burun estetiği | ✓ | ✓ | ✓ |
-| Meme estetiği | ✓ | ✓ | ✓ |
-| Liposuction & BBL | ✓ | ✓ | ✓ |
-| Göz kapağı estetiği | ✓ | ✓ | ✓ |
-| Karın germe | ✓ | ✓ | ✓ |
-| Yüz germe | ✓ | ✓ | ✓ |
-| Hollywood smile (diş) | ✓ | ✓ | ✓ |
-| Fiyat listesi | ✓ | ✓ | ✓ |
-| Rehber: "Türkiye'de saç ekimi ne kadar?" | ✓ | ✓ | ✓ |
-| Gizlilik politikası | ✓ | ✓ | ✓ |
+| Sayfa | EN | DE | AR | TR |
+|---|---|---|---|---|
+| Ana sayfa | ✓ | ✓ | ✓ | ✓ |
+| Saç ekimi | ✓ | ✓ | ✓ | ✓ |
+| Burun estetiği | ✓ | ✓ | ✓ | ✓ |
+| Meme estetiği | ✓ | ✓ | ✓ | ✓ |
+| Liposuction & BBL | ✓ | ✓ | ✓ | ✓ |
+| Göz kapağı estetiği | ✓ | ✓ | ✓ | ✓ |
+| Karın germe | ✓ | ✓ | ✓ | ✓ |
+| Yüz germe | ✓ | ✓ | ✓ | ✓ |
+| Hollywood smile (diş) | ✓ | ✓ | ✓ | ✓ |
+| Fiyat listesi | ✓ | ✓ | ✓ | ✓ |
+| Rehber: "Türkiye'de saç ekimi ne kadar?" | ✓ | ✓ | ✓ | ✓ |
+| Gizlilik politikası | ✓ | ✓ | ✓ | ✓ |
 
 Her işlem sayfasında şunlar var: başlangıç fiyatı, pakete dahil olanlar, işlem süresi ve iyileşme bilgileri, teknikler, kimler için uygun olduğu, gün gün seyahat planı, sık sorulan sorular ve her yerde WhatsApp butonu.
 

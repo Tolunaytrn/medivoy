@@ -1,6 +1,6 @@
 # Medivoy
 
-Saç ekimi ve estetik cerrahi için sağlık turizmi sitesi. İngilizce, Almanca ve Arapça olarak hazırlandı. Ziyaretçiler WhatsApp üzerinden teklif istiyor.
+Saç ekimi ve estetik cerrahi için sağlık turizmi sitesi. İngilizce, Almanca, Arapça ve Türkçe olarak hazırlandı; ana sayfa İngilizce. Ziyaretçiler WhatsApp üzerinden teklif istiyor.
 
 Kararlar ve yol haritası için: [docs/PLAN.md](docs/PLAN.md)
 
@@ -28,7 +28,7 @@ GitHub'da dosyayı tarayıcıdan da düzenleyebilirsin: dosyayı aç → kalem s
 - `googleSiteVerification`: Search Console doğrulama kodu
 
 ### Metinler
-`src/content/en.mjs`, `de.mjs` ve `ar.mjs` dosyalarında her dilin tüm metinleri bulunur.
+`src/content/en.mjs`, `de.mjs`, `ar.mjs` ve `tr.mjs` dosyalarında her dilin tüm metinleri bulunur.
 
 ## Teknik
 - Bağımlılık yok, sadece Node 18+ gerekiyor.

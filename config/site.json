@@ -8,7 +8,7 @@
   "clinicName": "Soraca Medical",
   "clinicCity": "",
   "currency": "€",
-  "languages": ["en", "de", "ar"],
+  "languages": ["en", "de", "ar", "tr"],
   "defaultLanguage": "en",
   "_takip_aciklama": "Google Analytics 4 ölçüm kimliği (G-XXXX) ve Meta Pixel kimliği. Boş bırakılırsa takip kodu yüklenmez.",
   "ga4Id": "",

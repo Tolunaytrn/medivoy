@@ -17,11 +17,11 @@ for (const lang of site.languages) {
 const SITE_URL = site.siteUrl.replace(/\/$/, '');
 const PROCS = ['hair-transplant', 'rhinoplasty', 'breast-aesthetics', 'liposuction-bbl', 'eyelid-surgery', 'tummy-tuck', 'facelift', 'hollywood-smile'];
 const SECTION = {
-  prices: { en: 'prices', de: 'preise', ar: 'prices' },
-  privacy: { en: 'privacy', de: 'datenschutz', ar: 'privacy' },
-  guides: { en: 'guides', de: 'ratgeber', ar: 'guides' }
+  prices: { en: 'prices', de: 'preise', ar: 'prices', tr: 'fiyatlar' },
+  privacy: { en: 'privacy', de: 'datenschutz', ar: 'privacy', tr: 'gizlilik' },
+  guides: { en: 'guides', de: 'ratgeber', ar: 'guides', tr: 'rehber' }
 };
-const LOCALE_NUM = { en: 'en-GB', de: 'de-DE', ar: 'en-GB' };
+const LOCALE_NUM = { en: 'en-GB', de: 'de-DE', ar: 'en-GB', tr: 'tr-TR' };
 
 // ---------- helpers ----------
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -35,6 +35,7 @@ function priceText(lang, key) {
   const ui = content[lang].ui;
   if (lang === 'de') return `${ui.from} ${n} ${site.currency}`;
   if (lang === 'ar') return `${ui.from} ${n} ${site.currency}`;
+  if (lang === 'tr') return `${n} ${site.currency}'dan başlayan`;
   return `${ui.from} ${site.currency}${n}`;
 }
 function procVars(lang, key) {
@@ -216,7 +217,7 @@ function orgLd() {
   return {
     '@context': 'https://schema.org', '@type': 'Organization', name: site.brand, url: SITE_URL + '/',
     logo: SITE_URL + '/assets/favicon.svg',
-    contactPoint: [{ '@type': 'ContactPoint', telephone: '+' + site.whatsapp, contactType: 'customer service', availableLanguage: ['English', 'German', 'Arabic'] }]
+    contactPoint: [{ '@type': 'ContactPoint', telephone: '+' + site.whatsapp, contactType: 'customer service', availableLanguage: ['English', 'German', 'Arabic', 'Turkish'] }]
   };
 }
 
@@ -475,7 +476,8 @@ fs.writeFileSync(path.join(OUT, 'index.html'), `<!DOCTYPE html>
 ${site.languages.map((l) => `<link rel="alternate" hreflang="${l}" href="${abs(R.home(l))}">`).join('\n')}
 <link rel="alternate" hreflang="x-default" href="${SITE_URL}/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<script>(function(){var L=${JSON.stringify(site.languages)},s=(navigator.languages||[navigator.language||'en']),t='${site.defaultLanguage}';for(var i=0;i<s.length;i++){var c=String(s[i]).slice(0,2).toLowerCase();if(L.indexOf(c)>-1){t=c;break;}}location.replace(t+'/${PREVIEW ? 'index.html' : ''}'+location.search);})();</script>
+<meta http-equiv="refresh" content="0; url=${PREVIEW ? 'en/index.html' : 'en/'}">
+<script>location.replace('en/${PREVIEW ? 'index.html' : ''}'+location.search);</script>
 <style>body{font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;color:#0f4c5c}a{color:#0f766e;font-weight:600}</style>
 </head><body><p><strong>${esc(site.brand)}</strong> – ${rootLinks}</p></body></html>`);
 
